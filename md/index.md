@@ -5,9 +5,9 @@ Lost? Use the [sitemap](/sitemap/) at the bottom to find all the content, or sel
 
 ## who am I?
 
-2nd year PhD student in sociology at Sorbonne University (Paris, France), under the supervision of Gianluca Manzo. Graduate of the INSA-Sciences Po Rennes double degree in computer science and social sciences.
+3rd year PhD student in sociology at Sorbonne University (Paris, France), under the supervision of Gianluca Manzo. Graduate of the Sciences Po - INSA Rennes double degree in social sciences and computer science.
 
-Check out what's my [PhD subject](/phd/phd-subject/) or take a look at my [cv](/cv/). This website features a curated selection of my projects and experiences. If you want to have a look to older projects, please look at my LinkedIn or GitHub profiles.
+Check out what's my [PhD subject](/phd/phd-subject/), take a look at my [cv](/cv/), or at [my publications and works in progress](/phd/publications/). This website features a curated selection of my projects and experiences. If you want to have a look to older projects, please look at my LinkedIn or GitHub profiles.
 
 *The code of this website is available on my [GitHub repository](https://github.com/S0fian3M/S0fian3M.github.io).* 
 

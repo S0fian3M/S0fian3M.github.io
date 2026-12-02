@@ -1,4 +1,4 @@
-### [Working paper] Uncovering the Structural Belief Systems Behind the Green Attitude Behaviour Gap: Evidence Using Correlational Class Analysis
+### [Working paper] Belief Systems and the Green Attitude-Behaviour Gap: Structure versus Content in European Environmental Attitudes
 **Authors:** Mazières, Sofiane
 **Journal:**
 **Year:**

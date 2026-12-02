@@ -1,7 +1,7 @@
 ## Education
 
 * Ph.D student in Sociology, Sorbonne University, 2024 - 2027 (expected)
-* Double degree INSA Rennes & Sciences Po Rennes, 2018 - 2024
+* Double degree Sciences Po & INSA Rennes, 2018 - 2024
 * Erasmus+ at _Universidad Politécnica de Madrid_ (UPM), September 2022 - January 2023
 
 ## Work experience

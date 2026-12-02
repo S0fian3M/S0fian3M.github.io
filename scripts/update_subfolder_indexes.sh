@@ -21,8 +21,19 @@ find md -mindepth 1 -type d | while read dir; do
     filename=$(basename "$file" .md)
     [ "$filename" = "index" ] && continue
 
+
     file_title=$(grep -m 1 '^# ' "$file" | sed 's/^# //')
-    [ -z "$file_title" ] && file_title="$filename"
+    if [[ "$dir" == "md/phd/publications" ]] || [[ "$dir" == "md/phd/teaching" ]]; then
+      local heading
+      heading=$(grep -m1 '^### ' "$file" | sed 's/^### *//')
+      if [ -n "$heading" ]; then
+        [ -z "$file_title" ] && file_title="$heading"
+      else
+        [ -z "$file_title" ] && file_title="$filename"
+      fi
+    else
+      [ -z "$file_title" ] && file_title="$filename"
+    fi
 
     file_date=$(grep -m 1 '^date:' "$file" | sed 's/^date: *//')
     if [ -z "$file_date" ]; then

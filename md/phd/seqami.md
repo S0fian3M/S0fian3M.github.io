@@ -2,15 +2,15 @@
 
 (En français ci-dessous)
 
-SEQAMI is a mobile app I developed for my PhD, in order to study the mechanisms behind the diffusion of 'eco-responsible' behaviours. The download link will be added here as soon as it is made public.
+SEQAMI is a mobile app I developed for my PhD, in order to study the mechanisms behind the diffusion of 'eco-responsible' behaviours. The data collection period has ended and the app is currently not available on the app stores anymore.
 
-To contact me about the app: seqami.dev@gmail.com or sofiane.mazieres@sorbonne-universite.fr
+To contact me about the app: seqami.dev[at]gmail.com or sofiane.mazieres[at]sorbonne-universite.fr
 
 Data treatment is fully anonymous. You can find the privacy policy of the app <a href="/files/Privacy_Policy_SEQAMI.pdf" target="_blank">here</a>.
 
 ---
 
-SEQAMI est l'application mobile que j'ai développé dans le cadre de ma thèse, pour étudier les mécanismes de diffusion des comportements 'éco-responsables'. Le lien de téléchargement de l'application sera ajouté ici une fois rendue publique.
+SEQAMI est l'application mobile que j'ai développé dans le cadre de ma thèse, pour étudier les mécanismes de diffusion des comportements 'éco-responsables'. La période de collection des données est terminée, et l'application n'est actuellement plus disponible au téléchargement sur les magasins d'application.
 
 Pour me contacter à propos de l'application : seqami.dev@gmail.com ou sofiane.mazieres@sorbonne-universite.fr
 
