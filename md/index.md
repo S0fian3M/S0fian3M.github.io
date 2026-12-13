@@ -11,4 +11,4 @@ Check out what's my [PhD subject](/phd/phd-subject/), take a look at my [cv](/cv
 
 *The code of this website is available on my [GitHub repository](https://github.com/S0fian3M/S0fian3M.github.io).* 
 
-[LinkedIn](https://www.linkedin.com/in/sofiane-mazi%C3%A8res-96134a178/) · [Orcid](https://orcid.org/0009-0002-2856-3019)
+[LinkedIn](www.linkedin.com/in/sofiane-mazieres-96134a178) · [Orcid](https://orcid.org/0009-0002-2856-3019)
